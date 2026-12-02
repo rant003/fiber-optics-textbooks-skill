@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pdf
+*.epub
+*.zip
+*.png
+*.jpg
+.DS_Store
+Thumbs.db
